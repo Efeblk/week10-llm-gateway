@@ -1,0 +1,68 @@
+{
+  "config": {
+    "EASY_MODEL": "ollama_chat/qwen3:1.7b",
+    "HARD_MODEL": "ollama_chat/llama3.1:8b",
+    "FALLBACK_MODEL": "ollama_chat/qwen3:1.7b",
+    "REQUEST_TIMEOUT": 60.0
+  },
+  "easy_routed": {
+    "count": 10,
+    "passed": 10,
+    "mean_latency_s": 0.2921,
+    "median_latency_s": 0.0505,
+    "mean_latency_warm_s": 0.0497,
+    "min_latency_s": 0.0457,
+    "max_latency_s": 2.4739,
+    "mean_prompt_tokens": 54.4,
+    "mean_completion_tokens": 2,
+    "mean_actual_cost_usd": 0.0,
+    "mean_proj_gpt4o_usd": 0.000156,
+    "mean_proj_gpt4o_mini_usd": 9.36e-06
+  },
+  "hard_routed": {
+    "count": 10,
+    "passed": 10,
+    "mean_latency_s": 1.4146,
+    "median_latency_s": 1.4136,
+    "mean_latency_warm_s": 1.4,
+    "min_latency_s": 1.0932,
+    "max_latency_s": 1.8246,
+    "mean_prompt_tokens": 60.3,
+    "mean_completion_tokens": 118.5,
+    "mean_actual_cost_usd": 0.0,
+    "mean_proj_gpt4o_usd": 0.00133575,
+    "mean_proj_gpt4o_mini_usd": 8.014e-05
+  },
+  "easy_baseline_on_hard": {
+    "count": 10,
+    "passed": 10,
+    "mean_latency_s": 0.057,
+    "median_latency_s": 0.0563,
+    "mean_latency_warm_s": 0.0559,
+    "min_latency_s": 0.0532,
+    "max_latency_s": 0.0673,
+    "mean_prompt_tokens": 48.1,
+    "mean_completion_tokens": 2,
+    "mean_actual_cost_usd": 0.0,
+    "mean_proj_gpt4o_usd": 0.00014025,
+    "mean_proj_gpt4o_mini_usd": 0.0
+  },
+  "fallback_demo": {
+    "forced_model_error": {
+      "model_requested": "ollama_chat/nonexistent-primary-model",
+      "model_used": "ollama_chat/qwen3:1.7b",
+      "fell_back": true,
+      "primary_error": "NotFoundError: litellm.NotFoundError: Ollama_chatException - {\"error\":\"model 'nonexistent-primary-model' not found\"}",
+      "latency_s": 0.0541,
+      "output": "Positive"
+    },
+    "forced_timeout": {
+      "model_requested": "ollama_chat/llama3.1:8b",
+      "model_used": "ollama_chat/qwen3:1.7b",
+      "fell_back": true,
+      "primary_error": "Timeout: litellm.Timeout: OllamaException: litellm.Timeout: Read timed out. Timeout passed=0.001, time taken=0.016 seconds",
+      "latency_s": 0.0607,
+      "output": "Positive"
+    }
+  }
+}

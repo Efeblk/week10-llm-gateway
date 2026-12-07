@@ -1,0 +1,11 @@
+task,case_id,expected,prediction,passed,model_requested,model_used,fell_back,latency_s,prompt_tokens,completion_tokens,actual_cost_usd,proj_gpt4o_usd,raw_output
+easy_on_hard,baseline_easy_01,positive,positive,True,ollama_chat/llama3.1:8b,ollama_chat/llama3.1:8b,False,0.0673,46,2,0.0,0.000135,Positive
+easy_on_hard,baseline_easy_02,negative,negative,True,ollama_chat/llama3.1:8b,ollama_chat/llama3.1:8b,False,0.0563,47,2,0.0,0.0001375,Negative
+easy_on_hard,baseline_easy_03,neutral,neutral,True,ollama_chat/llama3.1:8b,ollama_chat/llama3.1:8b,False,0.0532,47,2,0.0,0.0001375,Neutral
+easy_on_hard,baseline_easy_04,positive,positive,True,ollama_chat/llama3.1:8b,ollama_chat/llama3.1:8b,False,0.0533,49,2,0.0,0.0001425,Positive
+easy_on_hard,baseline_easy_05,negative,negative,True,ollama_chat/llama3.1:8b,ollama_chat/llama3.1:8b,False,0.0538,49,2,0.0,0.0001425,Negative
+easy_on_hard,baseline_easy_06,neutral,neutral,True,ollama_chat/llama3.1:8b,ollama_chat/llama3.1:8b,False,0.0562,52,2,0.0,0.00015,Neutral
+easy_on_hard,baseline_easy_07,positive,positive,True,ollama_chat/llama3.1:8b,ollama_chat/llama3.1:8b,False,0.0557,50,2,0.0,0.000145,Positive
+easy_on_hard,baseline_easy_08,negative,negative,True,ollama_chat/llama3.1:8b,ollama_chat/llama3.1:8b,False,0.057,49,2,0.0,0.0001425,Negative
+easy_on_hard,baseline_easy_09,neutral,neutral,True,ollama_chat/llama3.1:8b,ollama_chat/llama3.1:8b,False,0.0578,45,2,0.0,0.0001325,Neutral
+easy_on_hard,baseline_easy_10,positive,positive,True,ollama_chat/llama3.1:8b,ollama_chat/llama3.1:8b,False,0.0594,47,2,0.0,0.0001375,Positive
